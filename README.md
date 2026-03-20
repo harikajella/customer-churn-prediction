@@ -1,12 +1,12 @@
 # Customer Churn Prediction
 
-## 📌 Project Overview
+## Project Overview
 
-This project predicts whether a customer will churn (leave a service) using machine learning techniques. It helps businesses identify customers at risk and take preventive actions.
+This project predicts customer churn using machine learning techniques. It helps identify customers who are likely to leave the service.
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * Pandas, NumPy
@@ -17,85 +17,41 @@ This project predicts whether a customer will churn (leave a service) using mach
 
 ---
 
-## 📊 Dataset
+## Methodology
 
-* Telco Customer Churn Dataset
-* Contains customer details like tenure, services, billing, and churn status
-
----
-
-## ⚙️ Steps Performed
-
-1. Data Loading and Cleaning
-2. Handling Missing Values
-3. Exploratory Data Analysis (EDA)
-4. Encoding Categorical Features
-5. Handling Imbalanced Data using SMOTE
-6. Train-Test Split
-7. Model Training:
-
-   * Decision Tree
-   * Random Forest
-   * XGBoost
-8. Model Evaluation:
-
-   * ROC-AUC Score
-   * Confusion Matrix
-   * Classification Report
+* Data cleaning and preprocessing
+* Handling missing values
+* Exploratory Data Analysis (EDA)
+* Encoding categorical variables
+* Handling class imbalance using SMOTE
+* Model training and evaluation
 
 ---
 
-## 🤖 Model Used
+## Models Used
 
-**Random Forest Classifier** (selected based on performance)
+* Decision Tree
+* Random Forest
+* XGBoost
+
+Random Forest was selected as the final model based on cross-validation performance using ROC-AUC.
 
 ---
 
-## 📈 Evaluation Metrics
+## Evaluation
 
-* Accuracy Score
 * ROC-AUC Score
-* Precision, Recall, F1-score
+* Confusion Matrix
+* Classification Report
 
-👉 Focus is on **Recall and F1-score** to correctly identify churn customers.
-
----
-
-## 🎯 Key Insights
-
-* Customers with shorter tenure are more likely to churn
-* Higher monthly charges increase churn probability
-* Month-to-month contract users churn more
+Focus is given to recall and F1-score due to class imbalance.
 
 ---
 
-## 🚀 Conclusion
-
-The model successfully predicts customer churn and can help businesses reduce customer loss by identifying high-risk customers early.
-
----
-
-## 🔮 Future Improvements
-
-* Hyperparameter tuning
-* Use OneHotEncoding for better performance
-* Try advanced models like LightGBM or CatBoost
-* Deploy as a web application
-
----
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 customer-churn-prediction/
 │── customer_churn_prediction.py
 │── README.md
-│── requirements.txt
 │── Telco-Customer-Churn.csv
-```
-
----
-
-## 🙌 Author
-
-* Harika Jella
